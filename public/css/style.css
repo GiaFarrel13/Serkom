@@ -1,0 +1,359 @@
+/* ======================
+   GLOBAL RESET
+   ====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+
+
+/* ======================
+   BACKGROUND & OVERLAY
+   (Landing & Login)
+   ====================== */
+.container {
+  background: url("/assets/bg rs pku wsb.png") no-repeat center center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 123, 255, 0.7),
+    rgba(216, 212, 212, 0.9)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+
+/* ======================
+   HEADER RS
+   ====================== */
+.header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.header img {
+  height: 55px;
+  margin-right: 10px;
+}
+
+.header span {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+
+
+/* ======================
+   LANDING PAGE CONTENT
+   ====================== */
+
+.overlay h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.overlay p {
+  color: #f1f1f1;
+  font-size: 15px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* ======================
+   BUTTON LANDING
+   ====================== */
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.buttons a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 36px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* tombol Masuk (biru) */
+.buttons .masuk {
+  background: #0d6efd;
+  color: white;
+  box-shadow: 0 6px 15px rgba(0,0,0,.2);
+}
+
+.buttons .masuk:hover {
+  background: #0b5ed7;
+}
+
+/* tombol Daftar (putih) */
+.buttons .daftar {
+  background: white;
+  color: #0d6efd;
+  border: 2px solid white;
+}
+
+.buttons .daftar:hover {
+  background: transparent;
+  color: white;
+}
+
+
+
+/* ======================
+   LOGIN PAGE
+   ====================== */
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  padding: 35px 30px;
+  border-radius: 20px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.login-box img {
+  height: 140px;
+  margin-bottom: 20px;
+}
+
+.login-box h2 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.login-box h3 {
+  color: #f1f1f1;
+  font-size: 14px;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+/* ======================
+   LOGIN FORM
+   ====================== */
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.forgot-password a {
+  font-size: 14px;
+  color: #5a2ea6;
+  text-decoration: underline;
+}
+
+.login-box input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(13,110,253,.5);
+}
+
+.login-box button {
+  width: 100%;
+  background: #0d6efd;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-box button:hover {
+  background: #0b5ed7;
+  transform: translateY(-2px);
+}
+
+
+
+/* ======================
+   SUCCESS / BERHASIL MASUK
+   ====================== */
+
+.success-overlay {
+  justify-content: center;
+}
+
+.success-card {
+  background: #ffffff;
+  padding: 45px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  max-width: 420px;
+  width: 100%;
+  animation: fadeScale 0.4s ease;
+}
+
+.success-card img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.success-card h2 {
+  color: #007bff;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.success-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* animasi halus */
+@keyframes fadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+/* ======================
+   DAFTAR PAGE (ONLY)
+   ====================== */
+
+.form-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+.form-card label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.checkbox-group input {
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+}
+
+.checkbox-group label {
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 1.4;
+}
+
+.btn-daftar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-daftar:hover {
+  background: #005ecb;
+}
+
+/* ======================
+   POPUP
+   ====================== */
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 14px;
+  text-align: center;
+  width: 300px;
+}
+
+.popup-content p {
+  margin-bottom: 20px;
+}
